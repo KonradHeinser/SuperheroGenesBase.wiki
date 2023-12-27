@@ -1,6 +1,7 @@
 List of updates made and uploaded to Steam, along with the next planned update.
 
  - AI Update - Early 2024 : Adds various settings to the Superhero Genes mod settings that allow your colonists to think more. As long as they have the abilities and enabled settings, they'll seek to revive dead colonists, apply buffs to themselves, destroy enemy targets, and more
+ - [Villains and Stereotypes](https://steamcommunity.com/sharedfiles/filedetails/?id=3088653906) Upgrade : Made villains a larger threat while also making them a potentially valuable ally. This includes an end game quest for those who rise enough through the ranks
  - Super Powers 5: Psionics 2 - December 3, 2023 : Added 2 new Psionic paths(28 genes), along with several new options in the Superhero Genes mod options menu. The Expensive Base, Supers Everywhere, and Activatable Super Genes mods are included in the options, along with options that makes the basic genes have ranges
  - Super Powers 4: Hemomancy - October 29, 2023 : Added 40 new genes for the Hemomancer. Hemomancers, or blood mages, utilize hemogen to accomplish many feats, from regrowing limbs to draining the blood of a distant enemy
  - Archetypes 2 - October 7, 2023 : Added 46 new genes, 36 powers and 10 archetypes using those powers. The powers in this update are focused mostly on summoning resources and changing your pawn's size with abilitie
