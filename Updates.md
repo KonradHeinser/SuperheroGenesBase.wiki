@@ -8,4 +8,4 @@ List of updates made and uploaded to Steam, along with the next planned update.
  - Super Powers Update 2 - August 2, 2023: Added super powers mostly related to buffing allies and debuffing enemies. 
  - Super Powers Update 1 - July 16, 2023: Added a bunch of super powers, from flight to invisibility to laser eyes to reviving the dead to just straight up exploding things.
  - Super Mutations Update - July 01, 2023: Added a new type of superhero genes, Super Mutations. These mutations can provide great bonuses, but often take their price not through Metabolic efficiency, but by being detrimental to the pawn's other abilities.
- - Initial Release - May 24, 2023 : Only included the basic Superhero Genes, along with a mod that adds an enemy faction the uses them in [Villains and Stereotpyes](url=https://steamcommunity.com/sharedfiles/filedetails/?id=3088653906)
+ - Initial Release - May 24, 2023 : Only included the basic Superhero Genes, along with a mod that adds an enemy faction the uses them in [Villains and Stereotypes](https://steamcommunity.com/sharedfiles/filedetails/?id=3088653906)
