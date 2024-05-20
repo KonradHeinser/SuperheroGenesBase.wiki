@@ -1,6 +1,6 @@
 List of updates made and uploaded to Steam, along with the next planned update.
 
- - Super Flaws - Someday Soonish, Probably : New types of genes that give various penalties in exchange for giving metabolic efficiency to provide more Super Genes related options
+ - Super Flaws - May 20, 2024 : New types of genes that give various penalties in exchange for giving metabolic efficiency to provide more Super Genes related options. Also added 4 new generic powers and a xenotype
  - Super Powers 6: Radiomancy - March 9, 2024 : Adds a new Supreme Archetype, Radiomancers, with a total of 36 new genes. Unlike the other two Supreme Archetypes, Radiomancers doesn't use tiered paths, and has slightly more involved resource management than the other two. Also includes upgraded code for the blast and laser eyes powers
  - AI and Independence Update - January 5, 2024 : Added various settings to the Superhero Genes mod settings that allow your colonists to think more. As long as they have the abilities and enabled settings, they'll seek to revive dead colonists, apply buffs to themselves, use offensive abilities on enemy targets, and more. This also removed the hard requirement for Royalty and Ideology, and added VAE achievements
  - Super Powers 5: Psionics 2 - December 3, 2023 : Added 2 new Psionic paths(28 genes), along with several new options in the Superhero Genes mod options menu. The Expensive Base, Supers Everywhere, and Activatable Super Genes mods are included in the options, along with options that makes the basic genes have ranges
