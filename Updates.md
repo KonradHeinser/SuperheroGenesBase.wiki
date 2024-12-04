@@ -1,5 +1,6 @@
 List of updates made and uploaded to Steam, along with the next planned update.
 
+ - [Hero Organization](https://steamcommunity.com/sharedfiles/filedetails/?id=3321596781) Release - August 31, 2024 : Made a mod that adds neutral hero factions and a hero organization that gives quests to fight the League of Villains
  - Super Flaws - May 20, 2024 : New types of genes that give various penalties in exchange for giving metabolic efficiency to provide more Super Genes related options. Also added 4 new generic powers and a xenotype
  - Super Powers 6: Radiomancy - March 9, 2024 : Adds a new Supreme Archetype, Radiomancers, with a total of 36 new genes. Unlike the other two Supreme Archetypes, Radiomancers doesn't use tiered paths, and has slightly more involved resource management than the other two. Also includes upgraded code for the blast and laser eyes powers
  - AI and Independence Update - January 5, 2024 : Added various settings to the Superhero Genes mod settings that allow your colonists to think more. As long as they have the abilities and enabled settings, they'll seek to revive dead colonists, apply buffs to themselves, use offensive abilities on enemy targets, and more. This also removed the hard requirement for Royalty and Ideology, and added VAE achievements
