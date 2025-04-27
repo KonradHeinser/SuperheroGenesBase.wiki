@@ -6,6 +6,8 @@ Ever wanted your pawns to be able to lift extreme weights? Want them to be able 
 
 This mod will also remove the armor cap for vanilla, assuming a mod before it in your list hasn't already done so.
 
+If anything in this wiki is not in your game, then Steam has not been updating your version of the mod properly. To fix this, you need to purge the existing files and force Steam to redownload them.
+
 ---
 
 ![Icon Explanation](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/SHGInfoExplanation.png)
