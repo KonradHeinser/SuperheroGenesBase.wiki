@@ -2,6 +2,12 @@
 
 ![Preview](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/About/Preview.png)
 
+Ever wanted your pawns to be able to lift extreme weights? Want them to be able to research things at frankly ridiculous speeds? This mod allows you to give pawns various super powers that, much like in superhero movies, allows them to ignore the laws of common sense. This currently adds hundreds new genes that aim to make pawns significantly more powerful without becoming so overpowered that they are completely untouchable. 
+
+This mod will also remove the armor cap for vanilla, assuming a mod before it in your list hasn't already done so.
+
 ---
 
 ![Icon Explanation](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/SHGInfoExplanation.png)
+
+---
