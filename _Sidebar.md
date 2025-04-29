@@ -1,3 +1,7 @@
 # [Home](https://github.com/KonradHeinser/SuperheroGenesBase/wiki)
 # [Updates](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Updates)
 # [Available Settings](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Available-Settings)
+
+---
+
+# [Basic Genes](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Basic-Genes)
