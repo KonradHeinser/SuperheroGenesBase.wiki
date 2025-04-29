@@ -2,12 +2,64 @@
 
 ---
 
-# Super Genes
+# Durability
+
+![Antisuper Durability](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiDurability.png)
+![Unsuper Durability](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnDurability.png)
+![Super Durability](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperDurability.png)
 
 ---
 
-# Unsuper Genes
+# Healing
+
+![Antisuper Healing](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiHealing.png)
+![Unsuper Healing](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnHealing.png)
+![Super Healing](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperHealing.png)
 
 ---
 
-# Anti-super Genes
+# Intelligence
+
+![Antisuper Intelligence](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiIntelligence.png)
+![Unsuper Intelligence](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnIntelligence.png)
+![Super Intelligence](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperIntelligence.png)
+
+---
+
+# Perception
+
+![Antisuper Perception](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiPerception.png)
+![Unsuper Perception](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnPerception.png)
+![Super Perception](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperPerception.png)
+
+---
+
+# Persuasion
+
+![Antisuper Persuasion](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiPersuasion.png)
+![Unsuper Persuasion](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnPersuasion.png)
+![Super Persuasion](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperPersuasion.png)
+
+---
+
+# Precision
+
+![Antisuper Precision](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiPrecision.png)
+![Unsuper Precision](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnPrecision.png)
+![Super Precision](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperPrecision.png)
+
+---
+
+# Speed
+
+![Antisuper Speed](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiSpeed.png)
+![Unsuper Speed](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnSpeed.png)
+![Super Speed](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperSpeed.png)
+
+---
+
+# Strength
+
+![Antisuper Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiStrength.png)
+![Unsuper Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnStrength.png)
+![Super Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperStrength.png)
