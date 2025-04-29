@@ -13,3 +13,5 @@ If anything in this wiki is not in your game, then Steam has not been updating y
 ![Icon Explanation](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/SHGInfoExplanation.png)
 
 ---
+
+[![Basic Genes Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/SHGBasic.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Basic-Genes)
