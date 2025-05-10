@@ -16,7 +16,8 @@ List of updates made and uploaded to Steam, along with the next planned update.
 
 - July 27, 2024 : Added 4 new flaws, Hydrophobia, Super Pyrophobia, No Natural Healing, and Same Trick Pony; a new offensive gene called Death From Above, and 7 new super creating drug variants
 - July 5, 2024 : Added a Lesser Laser Eyes that non-supers can also use, and a world travel ability for the flight genes
-- Super Flaws - May 20, 2024 : New types of genes that give various penalties in exchange for giving metabolic efficiency to provide more Super Genes related options. Also added 4 new generic powers and a xenotype
+- Super Flaws - May 20, 2024 : New types of genes that give various penalties in exchange for giving metabolic efficiency to provide more Super Genes related options. Also added 4 new generic powers and a xenotype. 
+  - This is the last major update planned for the base mod, and most future updates will be limited to bug fixes, minor additions, re-balances, and rewordings
 
 ---
 
