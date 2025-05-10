@@ -1,3 +1,8 @@
+# Basic Genes
+
+These are the genes which give basic stats to supers like armor, movement speed, accuracy, learning speed, etc. All Super and Anti-Super Genes have settings related to them that increase the variants.
+
+
 ![Base Superhero Gene](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/BaseGene.png)
 ![Super Gluttony](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperGluttony.png)
 
