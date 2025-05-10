@@ -70,3 +70,7 @@ These are the genes which give basic stats to supers like armor, movement speed,
 ![Antisuper Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiStrength.png)
 ![Unsuper Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnStrength.png)
 ![Super Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperStrength.png)
+
+---
+
+[Click Here to Return to the Main Page](https://github.com/KonradHeinser/SuperheroGenesBase/wiki)
