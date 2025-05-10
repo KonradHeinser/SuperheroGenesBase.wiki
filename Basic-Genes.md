@@ -1,5 +1,3 @@
-# Basic Genes
-
 These are the genes which give basic stats to supers like armor, movement speed, accuracy, learning speed, etc. All Super and Anti-Super Genes have settings related to them that increase the variants.
 
 ---
