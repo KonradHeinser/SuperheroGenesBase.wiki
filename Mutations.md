@@ -1,5 +1,3 @@
-# Mutations
-
 These are genes which give lack metabolic changes, and instead grant both bonuses and penalties. Normally, only one mutation may be selected, but this can be toggled in the settings
 
 ---
