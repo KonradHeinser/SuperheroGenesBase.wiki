@@ -73,4 +73,5 @@ These are the genes which give basic stats to supers like armor, movement speed,
 
 ---
 
-[Click Here to Return to the Main Page](https://github.com/KonradHeinser/SuperheroGenesBase/wiki)
+[![Main Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/About/Preview.png)
+](https://github.com/KonradHeinser/SuperheroGenesBase/wiki)
