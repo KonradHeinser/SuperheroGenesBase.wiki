@@ -5,3 +5,4 @@
 ---
 
 # [Basic Genes](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Basic-Genes)
+# [Mutations](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Mutations)
