@@ -23,3 +23,4 @@ If anything in this wiki is not in your game, then Steam has not been updating y
 [![Passives Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Passives.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Passives)
 [![Summoning Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Summoning.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Summoning)
 [![Archetypes Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Archetypes.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Archetypes)
+[![Resistances Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Resistances.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Resistances)
