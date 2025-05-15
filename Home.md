@@ -21,3 +21,4 @@ If anything in this wiki is not in your game, then Steam has not been updating y
 [![Offense Powers Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/OffensePowers.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Offense-Powers)
 [![Support Powers Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/SupportPowers.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Support-Powers)
 [![Passives Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Passives.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Passives)
+[![Summoning Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Summoning.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Summoning)
