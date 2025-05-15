@@ -16,3 +16,4 @@ If anything in this wiki is not in your game, then Steam has not been updating y
 
 [![Basic Genes Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/SHGBasic.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Basic-Genes)
 [![Mutations Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Mutations.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Mutations)
+[![Super Flaws Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/SuperFlaws.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Super-Flaws)
