@@ -37,3 +37,11 @@
 
 **Pawns with [anti-super basic genes](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Basic-Genes) can take anti-power genes which debuff everyone around them. Each gene gives two abilities, one that causes debuffs similar to the unsuper gene and one that causes debuffs similar to the anti-super gene. Multiple can be active at once, but half a day after the first one is activated the pwan will fall into a comatose state for half a day or two days respectively.**
 
+![Anti-power (Durability)](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Specializations/AntiPower_Durability.png)
+![Anti-power (Healing)](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Specializations/AntiPower_Healing.png)
+![Anti-power (Intelligence)](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Specializations/AntiPower_Intelligence.png)
+![Anti-power (Perception)](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Specializations/AntiPower_Perception.png)
+![Anti-power (Persuasion)](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Specializations/AntiPower_Persuasion.png)
+![Anti-power (Precision)](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Specializations/AntiPower_Precision.png)
+![Anti-power (Speed)](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Specializations/AntiPower_Speed.png)
+![Anti-power (Strength)](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Specializations/AntiPower_Strength.png)
