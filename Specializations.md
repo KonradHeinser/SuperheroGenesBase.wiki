@@ -2,7 +2,7 @@
 
 ---
 
-# Minor Specializations
+## Minor Specializations
 
 **These genes only require the pawn has the base gene and lacks the related unsuper gene. When used, the related portion of the base superhero gene is temporarily countered for a day. For abilities that are not instant and provide some bonus for a brief time (usually a few hours), the penalty does not start until those bonuses end.**
 
@@ -17,7 +17,7 @@
 
 ---
 
-# Major Specializations
+## Major Specializations
 
 **These genes provide much more potent bonuses than the minor version, but require the related [basic super gene](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Basic-Genes) and their penalties are generally stretched over 10 days instead of just 1 with a few exceptions (i.e. beelzebub doesn't have a penalty and sprinter outright leaves the pawn unconscious). A pawn can only ever have one major specialization.**
 
@@ -33,7 +33,7 @@
 
 ---
 
-# Anti-Powers
+## Anti-Powers
 
 **Pawns with [anti-super basic genes](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Basic-Genes) can take anti-power genes which debuff everyone around them. Each gene gives two abilities, one that causes debuffs similar to the unsuper gene and one that causes debuffs similar to the anti-super gene. Multiple can be active at once, but half a day after the first one is activated the pwan will fall into a comatose state for half a day or two days respectively.**
 
