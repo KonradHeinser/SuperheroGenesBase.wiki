@@ -1,4 +1,4 @@
-This mod contains a lot of settings that were added with the goal of making this mod somewhat customizable. This page lists all of these settings for you, along with a basic description of what they do. Some settings require others be active, which is shown through indentation
+This mod contains a lot of settings that were added with the goal of making this mod somewhat customizable. This page lists all of these settings for you, along with a basic description of what they do. Some settings require others be active, which is shown through indentation. Assume all settings require restarting the game.
 
 ---
 
