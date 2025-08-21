@@ -4,7 +4,7 @@ This mod contains a lot of settings that were added with the goal of making this
 
 ### SHG - Base Settings
 
-- Allow Condensed Meteors : Default (Active) : Normally, meteors have a chance to replace their contents with the ores that summoners summon, which provides far more resources, and that effect can be toggled using this setting
+- Allow Condensed Meteors : Default (Active) : Normally, meteors have a chance to replace their contents with the ores that summoners summon, which provides far more resources, and that effect can be toggled using this setting. Meteors that are replaced will say super compacted instead of just compacted (i.e. Super Compacted Plasteel in place of Compacted Plasteel)
 - Multi-Mutation Supers : Default (Inactive) : When enabled, mutations are no longer always mutually exclusive with each other
 - Multi-Archetype Supers : Default (Inactive) : When enabled, archetypes are no longer always mutually exclusive with each other
 - Expensive Base : Default (Inactive) : When active, the [base superhero gene](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Basic-Genes) has a -8 metabolic efficiency, while the [dormant super archetype]() has a metabolic efficiency of 8
