@@ -68,8 +68,3 @@
 ![Antisuper Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/AntiStrength.png)
 ![Unsuper Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/UnStrength.png)
 ![Super Strength](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Basic/SuperStrength.png)
-
----
-
-[![Main Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/About/Preview.png)
-](https://github.com/KonradHeinser/SuperheroGenesBase/wiki)
