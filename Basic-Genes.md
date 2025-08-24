@@ -1,4 +1,4 @@
-**These are the genes which give basic stats to supers like armor, movement speed, accuracy, learning speed, etc. All Super and Anti-Super Genes have settings related to them that increase the variants.**
+**These are the genes which give basic stats to supers like armor, movement speed, accuracy, learning speed, etc. All Super and Anti-Super Genes have settings related to them that increase the variants. Assuming the Remove SHG Base Prereq setting is not active, most genes in this mod will require the Base Superhero Gene**
 
 ---
 
