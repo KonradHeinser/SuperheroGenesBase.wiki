@@ -9,3 +9,4 @@
 # [Super Flaws](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Super-Flaws)
 # [Specializations](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Specializations)
 
+# [Size Genes](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Size-Genes)
