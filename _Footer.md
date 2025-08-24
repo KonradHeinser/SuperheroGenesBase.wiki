@@ -1,1 +1,1 @@
-[Return to the Main Page]((https://github.com/KonradHeinser/SuperheroGenesBase/wiki))
+[Return to the Main Page](https://github.com/KonradHeinser/SuperheroGenesBase/wiki)
