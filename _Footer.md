@@ -1,1 +1,1 @@
-[![Main Page](https://github.com/KonradHeinser/SuperheroGenesBase/blob/main/Infoblocks/Footer.png)](https://github.com/KonradHeinser/SuperheroGenesBase/wiki)
+[Return to the Main Page]((https://github.com/KonradHeinser/SuperheroGenesBase/wiki))
