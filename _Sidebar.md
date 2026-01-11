@@ -14,3 +14,12 @@
 # [Archetypes](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Archetypes)
 # [Resistances](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Resistances)
 # [Size Genes](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Size-Genes)
+
+---
+
+# [Psionic Paths](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Psionic-Paths)
+# [Hemomantic Paths](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Hemomantic-Paths)
+# [Radiomancy Paths](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Radiomancy-Paths)
+# [Super Pills](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Super-Pills)
+# [Villains and Stereotypes](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Villains-and-Stereotypes)
+# [Hero Organization](https://github.com/KonradHeinser/SuperheroGenesBase/wiki/Hero-Organization)
