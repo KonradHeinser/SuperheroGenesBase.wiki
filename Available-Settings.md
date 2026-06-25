@@ -48,6 +48,7 @@ To minimize intrusion, autocast conditions are only checked when pawns have just
 
 ### SHG - Villains & Stereotypes
 
+- Don't Blow Up the World : Default (Inactive) : When enabled, this stops the Armageddon Clock world effect (which forces a game over after 24 hours) from starting when the Villain final quest is a success or when the final quest in Hero Organization is failed
 - Medieval Villains : Default (Inactive) : When enabled, villains will spawn with medieval weapons and armors instead of industrial and spacer equipment
 - Vengeful One Hediff : Default (Active) : By default, the "The Vengeful One" scenario will cause the starting pawn to be almost completely immune to mental breaks. This setting toggles that
 
